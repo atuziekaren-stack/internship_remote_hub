@@ -2,4 +2,3 @@ Weekly Learning Goals
 1. Learn Git commands
 2. Understand Github repositories
 3. Learn how to write proper code using JavaScript
-4. Extra information.Temporary information
