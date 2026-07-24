@@ -1,0 +1,1 @@
+{"version":3,"file":"ListTemplate.d.ts","sourceRoot":"","sources":["../../src/classes/ListTemplate.ts"],"names":[],"mappings":"AAUA,OAAO,EAAE,YAAY,EAAE,MAAM,+BAA+B,CAAC;AAE7D,qBAAa,YAAY;IACX,OAAO,CAAC,SAAS;IAA7B,YAAoB,SAAS,EAAE,gBAAgB,EAAG;IAElD,MAAM,CAAC,IAAI,EAAE,YAAY,EAAE,OAAO,EAAE,MAAM,EAAE,GAAG,EAAE,OAAO,GAAG,KAAK,QAgB/D;CACF"}
